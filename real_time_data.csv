@@ -1,0 +1,11 @@
+station_name,latitude,longitude,city,pm25,source,timestamp,aqi_category,aqi_color,temperature,humidity,wind_speed,pressure
+Delhi AQI Station,28.612498,77.237388,Delhi,149,WAQI,2026-02-25 13:02:16.698561,Unhealthy for Sensitive,orange,29.49,10.0,3.2,1012.0
+Mumbai AQI Station,19.0863,72.8888,Mumbai,135,WAQI,2026-02-25 13:02:18.049431,Unhealthy for Sensitive,orange,27.33,62.0,4.3,1012.0
+Bangalore AQI Station,12.938539,77.5901,Bangalore,68,WAQI,2026-02-25 13:02:19.173409,Moderate,yellow,29.96,27.0,1.35,1010.0
+Chennai AQI Station,13.1036,80.2909,Chennai,30,WAQI,2026-02-25 13:02:20.299957,Good,green,28.65,62.0,5.57,1012.0
+Kolkata AQI Station,22.5367507,88.3638022,Kolkata,165,WAQI,2026-02-25 13:02:21.838579,Unhealthy,red,32.18,22.0,3.55,1010.0
+Hyderabad AQI Station,17.417094,78.457437,Hyderabad,100,WAQI,2026-02-25 13:02:23.163134,Moderate,yellow,30.84,28.0,2.22,1012.0
+Pune AQI Station,18.529603,73.849586,Pune,232,WAQI,2026-02-25 13:02:24.604954,Very Unhealthy,purple,30.84,20.0,1.89,1012.0
+Ahmedabad AQI Station,23.002657,72.591912,Ahmedabad,180,WAQI,2026-02-25 13:02:28.362675,Unhealthy,red,33.85,16.0,2.4,1011.0
+Jaipur AQI Station,26.9164092,75.7994901,Jaipur,177,WAQI,2026-02-25 13:02:29.225678,Unhealthy,red,27.27,24.0,1.84,1014.0
+Lucknow AQI Station,26.8821003,80.9302753,Lucknow,167,WAQI,2026-02-25 13:02:30.846358,Unhealthy,red,31.03,13.0,4.15,1011.0
